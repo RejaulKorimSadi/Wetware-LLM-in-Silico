@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or the results, please cite the preprint."
+title: "The Cellular Data Center: An In-Silico, Falsifiable Blueprint for Language Machines Built on Living Neural Tissue"
+authors:
+  - family-names: Sadi
+    given-names: Md Rejaul Korim
+    orcid: "https://orcid.org/0009-0004-1116-2985"
+  - family-names: Ruhan
+    given-names: Azuad Islam
+  - family-names: Chowdhury
+    given-names: Dewan Fahad
+repository-code: "https://github.com/RejaulKorimSadi/Wetware-LLM-in-Silico"
+license: MIT
