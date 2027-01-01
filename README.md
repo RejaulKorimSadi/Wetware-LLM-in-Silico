@@ -158,6 +158,10 @@ paper/            preprint PDF
 If you build in wetware, organoid computing or neuromorphic hardware, we would like to hear from you: feedback on the design, access to real tissue data, or where it breaks.
 Contact: Md Rejaul Korim Sadi, rejaulkorimsadi@gmail.com
 
+## Other copies
+
+The data is also on [Hugging Face](https://huggingface.co/datasets/rejaulkorimsadi/wetware-llm-in-silico) and [Kaggle](https://www.kaggle.com/datasets/mdrejaulkorimsadi/wetware-llm-in-silico).
+
 ## Citation
 
 ```bibtex
